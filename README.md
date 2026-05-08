@@ -8,7 +8,7 @@ This form allows employees to submit leave requests digitally, eliminating the n
 
 ## Form Fields
 
-| # | Field | Type |
+| # | Field | Type | 
 |---|-------|------|
 | 1 | Full Name | Short answer |
 | 2 | E-mail Address | Short answer |
@@ -26,7 +26,7 @@ This form allows employees to submit leave requests digitally, eliminating the n
 
 ## Built With
 
-- [Microsoft Forms](https://forms.microsoft.com) — part of Microsoft 365
+- [Microsoft Forms](https://forms.microsoft.com/)) — part of Microsoft 365
 
 ## Notes
 
